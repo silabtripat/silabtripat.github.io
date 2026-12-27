@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Judul Website Kamu</title>
+  <style>
+    body, html {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+    }
+    iframe {
+      width: 100%;
+      height: 100vh;
+      border: none;
+      display: block;
+    }
+  </style>
+</head>
+<body>
+  <iframe 
+    src="https://script.google.com/macros/s/AKfycbxH5pVVC50rDPp_so-zNVx-2aidNLXssfI1bSQHKQ4UhJ9YVZQTqq1aQc8MGe27naYQmA/exec" 
+    allow="fullscreen; camera; microphone; geolocation">
+  </iframe>
+</body>
+</html>
